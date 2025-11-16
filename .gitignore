@@ -1,0 +1,40 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Файлы с данными
+vacancies_*.json
+vacancies_*.csv
+*_extracted.json
+*_for_ai.json
+*_prompt.txt
+
+# Результаты анализа
+analysis_report.*
+analysis_*.json
+analysis_*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.log
+
